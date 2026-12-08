@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "packageName": "com.xiaoxiong.desktoppet",
+  "versionCode": 19,
+  "versionName": "0.5.0-alpha.14",
+  "apk": "小熊桌宠-v0.5.0-alpha.14-内置更新地址版.apk",
+  "sizeBytes": 74653370,
+  "sha256": "230bdb747a05cb061a10482113db9efbaaa4048a46f412ae66b2e93f99db81a5",
+  "notes": "内置小熊 GitHub Pages 更新地址。安装后可直接在软件里检查更新。"
+}
