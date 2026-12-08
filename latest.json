@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.xiaoxiong.desktoppet",
-  "versionCode": 19,
-  "versionName": "0.5.0-alpha.14",
-  "apk": "小熊桌宠-v0.5.0-alpha.14-内置更新地址版.apk",
-  "sizeBytes": 74653370,
-  "sha256": "230bdb747a05cb061a10482113db9efbaaa4048a46f412ae66b2e93f99db81a5",
-  "notes": "内置小熊 GitHub Pages 更新地址。安装后可直接在软件里检查更新。"
+  "versionCode": 20,
+  "versionName": "0.5.0-alpha.15",
+  "apk": "小熊桌宠-v0.5.0-alpha.15-天气查询修复版.apk",
+  "sizeBytes": 74669878,
+  "sha256": "ab9c09843b11acda205c56b2ff342a30ff0ee1b765478a47249c328917ae5983",
+  "notes": "修复杭州等中文城市名解析和当地日期。MCP 不通时走 Open-Meteo 官方接口；天气字幕和朗读使用已核对数据。"
 }
