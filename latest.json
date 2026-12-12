@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.xiaoxiong.desktoppet",
-  "versionCode": 20,
-  "versionName": "0.5.0-alpha.15",
-  "apk": "小熊桌宠-v0.5.0-alpha.15-天气查询修复版.apk",
-  "sizeBytes": 74669878,
-  "sha256": "ab9c09843b11acda205c56b2ff342a30ff0ee1b765478a47249c328917ae5983",
-  "notes": "修复杭州等中文城市名解析和当地日期。MCP 不通时走 Open-Meteo 官方接口；天气字幕和朗读使用已核对数据。"
+  "versionCode": 21,
+  "versionName": "0.5.0-alpha.16",
+  "apk": "小熊桌宠-v0.5.0-alpha.16-湖畔互动版.apk",
+  "sizeBytes": 97424700,
+  "sha256": "48e5b5609ffafd1212278a4a11181616a988a3367a1183a6d07fd3da055a86ac",
+  "notes": "换上湖畔玻璃界面，重新设计 28 个动作。按住头顶轻揉、长按身体拥抱，沿肚皮下滑再回挠。点一下爪子，等小熊抬手再碰掌心。新增立体毛绒手脚和藏猫猫，修复肩部空隙。"
 }
