@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.xiaoxiong.desktoppet",
-  "versionCode": 25,
-  "versionName": "0.5.0-alpha.20",
-  "apk": "小熊桌宠-v0.5.0-alpha.20-窗边陪伴版.apk",
-  "sizeBytes": 77126626,
-  "sha256": "726635a4e506bda9556d7278d9a8add2140028b599715b24e4d482e01e54da8f",
-  "notes": "小熊搬进了窗边小屋。白天看湖，夜里亮灯，横屏也有专属风景。换上更蓬松的卷绒小熊，新增挥爪、歪头、打盹等 8 种待机动作和 48 句文字气泡。打开「设置 → 感知与互动 → 窗边小屋」，可以调整光线、开关动作和选择台词频率。"
+  "versionCode": 30,
+  "versionName": "0.5.0-alpha.25",
+  "apk": "小熊桌宠-v0.5.0-alpha.25-小熊剧场版.apk",
+  "sizeBytes": 80385286,
+  "sha256": "faaa0bae2f5d438efffb9c6c1e3b250fc2e42e07752b0a79378b5aa1c3918052",
+  "notes": "小熊换上了蓬松的新绒毛。打开「互动 → 表情」，可以试试开心、委屈、害羞、飞吻等 12 种表情和配套动作。调整了原有动作的节奏、转场和触摸回弹，保留语音对话和视线跟随。"
 }
