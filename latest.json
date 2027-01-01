@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.xiaoxiong.desktoppet",
-  "versionCode": 30,
-  "versionName": "0.5.0-alpha.25",
-  "apk": "小熊桌宠-v0.5.0-alpha.25-小熊剧场版.apk",
-  "sizeBytes": 80385286,
-  "sha256": "faaa0bae2f5d438efffb9c6c1e3b250fc2e42e07752b0a79378b5aa1c3918052",
-  "notes": "小熊换上了蓬松的新绒毛。打开「互动 → 表情」，可以试试开心、委屈、害羞、飞吻等 12 种表情和配套动作。调整了原有动作的节奏、转场和触摸回弹，保留语音对话和视线跟随。"
+  "versionCode": 34,
+  "versionName": "0.5.0-alpha.29",
+  "apk": "绒绒熊-v0.5.0-alpha.29-性能与稳定性版.apk",
+  "sizeBytes": 71337650,
+  "sha256": "457f7633dc2462666efc421f49c426ca5027af752db7a40dbf1ec99e86ef6fd0",
+  "notes": "小熊桌宠更名为「绒绒熊」，换上新图标。长按动作或表情可以收藏，还能按顺序连演。点月亮开启安静陪伴。小熊会望窗、晒太阳、打盹，松手后也能继续自己玩。优化头颈衔接和趴下时的手臂姿势，修复退出通话后状态和字幕偶尔重现的问题。保留原有毛发细节，缩小安装包。"
 }
